@@ -4,27 +4,26 @@
 </p>
 
 <p align="center">
-  National Skills Gold Medalist in Robotics & Top-20 National Finalist (Ministry of Defense Event).<br>
-  Building autonomous rovers, computer vision pipelines, and real-world mechatronic systems.
+  Building autonomous robotic systems, SLAM navigation pipelines, and real-time computer vision on real-world hardware.
 </p>
 
 ---
 
-### 🤖 Featured Robotics Projects
+### 🏆 Honors & Achievements
 
-- **Saleh 2 — Crisis & Hybrid Threat Hunter Rover**
-  Multi-purpose autonomous rover featuring 360° 2D/3D mapping (SLAM), RF signal analysis, environmental/weather telemetry, pollutant sensing, and through-rubble human detection.
-- **Saleh 1 — Mini Counter-UAV Defense System** *(Top 20 National Project)*
-  Mobile anti-drone platform with sky-scanning computer vision target tracking, RF electronic warfare neutralization, and secure online command & monitoring.
-- **Autonomous Fruit-Harvesting Robot** *(National Skills Gold Medal)*
-  Raspberry Pi-based smart robot using computer vision for citrus/apple detection, omnidirectional drive, and a multi-axis robotic manipulator & gripper.
+- 🥇 **National Gold Medalist in Robotics (2025 / 1404)** — Iran National Skills Competition, Technical and Vocational Training Organization (TVTO / WorldSkills Iran)
+- 🎖️ **Top 20 Nationwide** — National Innovation Event organized by the Ministry of Defense and Armed Forces of Iran
+- 🏅 **1st Place (Provincial, Nationally Judged)** — Student Nanotechnology Competition
+- 🏅 **1st Place (Provincial)** — Renewable Energy & Entrepreneurship Competition
+- 💡 **Inventor & Technical Educator** — Creator of 12 technological systems; official instructor who has mentored 300+ students and coached national medal-winning teams in robotics, Python, and embedded systems
 
 ---
 
-### 🏆 Key Achievements
-- 🥇 **Gold Medal** — National Skills Competition in Robotics (2025 / 1404)
-- 🎖️ **Top 20 Nationwide** — Ministry of Defense & Armed Forces Innovation Event
-- 💡 **Inventor** of 12 technological projects & mentor to 300+ students in robotics, Python, and embedded systems
+### 🤖 Core Focus
+
+- **Autonomy & Navigation:** ROS 2, SLAM, Path Planning, Gazebo Simulation
+- **Perception & Vision:** Computer Vision (OpenCV, YOLO), Stereo Depth & LiDAR Processing
+- **Edge AI & Mechatronics:** Real-time inference on embedded Linux, sensor fusion, and industrial automation
 
 ---
 
