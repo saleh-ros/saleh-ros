@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.svg" width="100%" alt="SALEH-ROS Matrix Header" />
+  <img src="./header.svg?v=2" width="100%" alt="SALEH-ROS Matrix Header" />
 </p>
 
 <p align="center">
