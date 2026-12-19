@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./header.svg?v=2" width="100%" alt="SALEH-ROS Matrix Header" />
+  <img src="./header.svg?v=3" width="100%" alt="Saleh Horanfar Matrix Header" />
 </p>
 
 <p align="center">
   <a href="https://github.com/saleh-ros">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=22&duration=2200&pause=700&color=FF0033&center=true&vCenter=true&width=780&lines=%5B+ROOT%40SALEH-ROS+%5D+%2F%2F+SYSTEM+ONLINE;ROBOTICS+%26+MECHATRONICS+RESEARCHER;ROS+2+%7C+SLAM+%7C+AUTONOMOUS+SYSTEMS;EDGE+AI+%26+COMPUTER+VISION+(YOLO+%2F+OPENCV);NATIONAL+GOLD+MEDALIST+IN+ROBOTICS+(IRAN+1404)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=22&duration=2200&pause=700&color=FF0033&center=true&vCenter=true&width=780&lines=%5B+SALEH+HORANFAR+%5D+%2F%2F+SYSTEM+ONLINE;ROBOTICS+%26+MECHATRONICS+RESEARCHER;ROS+2+%7C+SLAM+%7C+AUTONOMOUS+SYSTEMS;EDGE+AI+%26+COMPUTER+VISION+(YOLO+%2F+OPENCV);NATIONAL+GOLD+MEDALIST+IN+ROBOTICS+(IRAN+1404)" alt="Typing SVG" />
   </a>
 </p>
 
@@ -18,7 +18,7 @@
 ---
 
 ~~~bash
-[saleh-ros@ubuntu-24.04 ~]$ ros2 node info /core_identity
+[saleh-horanfar@ubuntu-24.04 ~]$ ros2 node info /saleh_horanfar
 > STATUS   : ACTIVE // RED_PROTOCOL
 > ROLE     : Robotics & Mechatronics Researcher | Official Instructor
 > FOCUS    : Autonomous Rovers • SLAM • Computer Vision • Edge AI
