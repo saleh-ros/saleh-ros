@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.svg?v=3" width="100%" alt="Saleh Horanfar Matrix Header" />
+  <img src="./banner_saleh.svg" width="100%" alt="Saleh Horanfar Matrix Header" />
 </p>
 
 <p align="center">
