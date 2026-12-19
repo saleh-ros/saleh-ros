@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:660011,100:ff0033&height=210&section=header&text=SALEH-ROS&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=CYBER%20ROBOTICS%20%E2%80%A2%20AUTONOMY%20%E2%80%A2%20EDGE%20AI&descAlignY=62&descSize=16&stroke=ff0033&strokeWidth=2" width="100%" />
+  <img src="./header.svg" width="100%" alt="SALEH-ROS Matrix Header" />
 </p>
 
 <p align="center">
