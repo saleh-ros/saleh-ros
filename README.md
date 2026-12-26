@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Saleh Houranfar" />
+  <img src="./assets/banner-gold.svg" width="100%" alt="Saleh Houranfar" />
 </p>
 
 Robotics software developer and instructor working across **ROS 2**, **embedded systems**, **Linux**, and **computer vision**. National Gold Medalist in Robotics (22nd WorldSkills Iran — 2025 / 1404).
