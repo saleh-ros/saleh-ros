@@ -1,60 +1,74 @@
-<p align="center">
-  <img src="./banner_saleh.svg" width="100%" alt="Saleh Horanfar Matrix Header" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/saleh-ros">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=22&duration=2200&pause=700&color=FF0033&center=true&vCenter=true&width=780&lines=%5B+SALEH+HORANFAR+%5D+%2F%2F+SYSTEM+ONLINE;ROBOTICS+%26+MECHATRONICS+RESEARCHER;ROS+2+%7C+SLAM+%7C+AUTONOMOUS+SYSTEMS;EDGE+AI+%26+COMPUTER+VISION+(YOLO+%2F+OPENCV);NATIONAL+GOLD+MEDALIST+IN+ROBOTICS+(IRAN+1404)" alt="Typing SVG" />
-  </a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3200&pause=1000&color=C83E2B&center=true&vCenter=true&width=700&lines=SALEH+HOURANFAR;ROBOTICS+%7C+ROS+2+%7C+EDGE+AI;FROM+BARE+METAL+TO+AUTONOMOUS+SYSTEMS" alt="Header" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=saleh-ros&label=SIGNAL+HITS&color=ff0033&style=for-the-badge" alt="Profile Views" />
-  <a href="mailto:Salehxhoranfar@gmail.com">
-    <img src="https://img.shields.io/badge/ENCRYPTED_MAIL-Salehxhoranfar@gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=ff0033" alt="Email" />
-  </a>
-</p>
+**Robotics & Mechatronics Developer · Embedded Systems · Edge AI**
+
+<br/>
+
+[![Website](https://img.shields.io/badge/PORTFOLIO-saleh32.ir-C83E2B?style=for-the-badge&labelColor=141414)](https://saleh32.ir)
+[![TIGRAN](https://img.shields.io/badge/LAB-TGRN.ir-4E8B42?style=for-the-badge&labelColor=141414)](https://tgrn.ir)
+[![GitHub Followers](https://img.shields.io/github/followers/saleh-ros?label=FOLLOWERS&style=for-the-badge&color=C83E2B&labelColor=141414)](https://github.com/saleh-ros)
+
+</div>
 
 ---
 
-~~~bash
-[saleh-horanfar@ubuntu-24.04 ~]$ ros2 node info /saleh_horanfar
-> STATUS   : ACTIVE // RED_PROTOCOL
-> ROLE     : Robotics & Mechatronics Researcher | Official Instructor
-> FOCUS    : Autonomous Rovers • SLAM • Computer Vision • Edge AI
-> OS_ENV   : Linux (LPIC-1) // ROS 2
-> MISSION  : Bridging AI intelligence with real-world hardware.
-~~~
+### `// ABOUT`
+
+Building full-stack physical machines—from custom mechanical structures and PCBs to embedded firmware, 3D perception, and ROS 2 autonomy.
+
+- **Focus:** Autonomous Mobile Robots, SLAM, Visual-Inertial Odometry, Edge Computer Vision
+- **Hardware:** Raspberry Pi 5, OAK-D-Lite, LiDAR, ESP32, Custom PCBs, 3D-Printed Mechanics
+- **Environment:** Ubuntu Linux, ROS 2 Jazzy, Gazebo Sim
 
 ---
 
-### 🔻 Honors & Achievements
+### `// TECH STACK`
 
-- 🥇 **National Gold Medalist in Robotics (2025 / 1404)** — Iran National Skills Competition, Technical and Vocational Training Organization (TVTO / WorldSkills Iran)
-- 🎖️ **Top 20 Nationwide** — National Innovation Event organized by the Ministry of Defense and Armed Forces of Iran
-- 🏅 **1st Place (Provincial, Nationally Judged)** — Student Nanotechnology Competition
-- 🏅 **1st Place (Provincial)** — Renewable Energy & Entrepreneurship Competition
-- 💡 **Inventor & Technical Educator** — Creator of 12 technological systems; official instructor who has mentored 300+ students and coached national medal-winning teams in robotics, Python, and embedded systems
+<div align="left">
+
+**Robotics & AI**
+<br/>
+![ROS 2](https://img.shields.io/badge/ROS_2_Jazzy-C83E2B?style=for-the-badge&logo=ros&logoColor=white)
+![Gazebo](https://img.shields.io/badge/Gazebo_Sim-141414?style=for-the-badge&logo=gazebo&logoColor=C83E2B)
+![Python](https://img.shields.io/badge/Python-4E8B42?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-141414?style=for-the-badge&logo=cplusplus&logoColor=C83E2B)
+![OpenCV](https://img.shields.io/badge/OpenCV-4E8B42?style=for-the-badge&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-141414?style=for-the-badge&logo=ultralytics&logoColor=4E8B42)
+
+**Embedded & Fabrication**
+<br/>
+![Linux](https://img.shields.io/badge/Ubuntu_Linux-C83E2B?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-141414?style=for-the-badge&logo=raspberrypi&logoColor=C83E2B)
+![ESP32](https://img.shields.io/badge/ESP32_%2F_MicroPython-4E8B42?style=for-the-badge&logo=espressif&logoColor=white)
+![KiCad](https://img.shields.io/badge/KiCad_PCB-141414?style=for-the-badge&logo=kicad&logoColor=4E8B42)
+![OpenSCAD](https://img.shields.io/badge/OpenSCAD-C83E2B?style=for-the-badge&logo=openscad&logoColor=white)
+
+</div>
 
 ---
 
-### 🔻 Core Stack & Hardware
+### `// FEATURED SYSTEMS`
 
-<p align="center">
-  <img src="https://img.shields.io/badge/ROS_2-000000?style=for-the-badge&logo=ros&logoColor=ff0033" />
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=ff0033" />
-  <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=ff0033" />
-  <img src="https://img.shields.io/badge/MicroPython-000000?style=for-the-badge&logo=micropython&logoColor=ff0033" />
-  <img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=ff0033" />
-  <img src="https://img.shields.io/badge/Linux_(LPIC--1)-000000?style=for-the-badge&logo=linux&logoColor=ff0033" />
-  <img src="https://img.shields.io/badge/Ubuntu-000000?style=for-the-badge&logo=ubuntu&logoColor=ff0033" />
-  <img src="https://img.shields.io/badge/OpenCV-000000?style=for-the-badge&logo=opencv&logoColor=ff0033" />
-  <img src="https://img.shields.io/badge/YOLO-000000?style=for-the-badge&logo=yolo&logoColor=ff0033" />
-  <img src="https://img.shields.io/badge/Raspberry_Pi-000000?style=for-the-badge&logo=raspberrypi&logoColor=ff0033" />
-  <img src="https://img.shields.io/badge/Arduino-000000?style=for-the-badge&logo=arduino&logoColor=ff0033" />
-  <img src="https://img.shields.io/badge/PLC_Industrial-000000?style=for-the-badge&logo=siemens&logoColor=ff0033" />
-</p>
+| System | Domain | Core Stack |
+| :--- | :--- | :--- |
+| **Saleh 2** | Autonomous Patrol & Threat-Detection Rover | `ROS 2` `SLAM` `OAK-D-Lite` `LiDAR` `RF` |
+| **3D Road & Rail Scanner** | Portable Stereo-Vision Defect Inspection | `ROS 2` `DepthAI` `IMU Fusion` `Edge AI` |
+| **1U CubeSat Platform** | Aerospace Hardware & Orbital Simulation | `Gazebo Sim` `RPi 5` `OAK-D-Lite` `CAD` |
+| **TIGRAN R&D** | Industrial Automation & Machine Vision | `OpenCV` `YOLO` `Custom PCB` `Embedded` |
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0033,50:660011,100:000000&height=110&section=footer" width="100%" />
-</p>
+---
+
+### `// TELEMETRY`
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saleh-ros&show_icons=true&hide_border=false&bg_color=0D1117&title_color=C83E2B&icon_color=4E8B42&text_color=C9D1D9&border_color=2B2B2B" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saleh-ros&layout=compact&hide_border=false&bg_color=0D1117&title_color=C83E2B&text_color=C9D1D9&border_color=2B2B2B" alt="Top Languages" />
+</div>
+
+---
+
+<div align="center">
+  <sub>Rusted chassis, live code.</sub>
+</div>
