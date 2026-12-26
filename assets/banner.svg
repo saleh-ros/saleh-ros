@@ -1,61 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 190" width="960" height="190">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 156" width="960" height="156">
   <defs>
-    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#30363D" opacity="0.45"/>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363D" opacity="0.4"/>
     </pattern>
-    <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#D4AF37"/>
       <stop offset="100%" stop-color="#8A6E1C"/>
     </linearGradient>
   </defs>
 
-  <!-- Seamless GitHub Dark Surface -->
-  <rect width="960" height="190" rx="10" fill="#0D1117"/>
-  <rect width="960" height="190" rx="10" fill="url(#dots)"/>
-  <rect x="0.75" y="0.75" width="958.5" height="188.5" rx="9.5" fill="none" stroke="#21262D" stroke-width="1.5"/>
+  <rect width="960" height="156" rx="10" fill="#0D1117"/>
+  <rect width="960" height="156" rx="10" fill="url(#dots)"/>
+  <rect x="0.75" y="0.75" width="958.5" height="154.5" rx="9.5" fill="none" stroke="#21262D" stroke-width="1.5"/>
+  <rect x="0" y="30" width="3" height="96" rx="1.5" fill="url(#gold)"/>
 
-  <!-- Left Subtle Accent Bar -->
-  <rect x="0" y="34" width="3" height="122" rx="1.5" fill="url(#goldLine)"/>
-
-  <!-- Main Typography -->
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif">
-    <text x="44" y="46" fill="#8B949E" font-size="11" font-weight="600" letter-spacing="2">ROBOTICS  ·  MECHATRONICS  ·  EMBEDDED SYSTEMS  ·  AI</text>
-    <text x="44" y="96" fill="#F0F6FC" font-size="36" font-weight="700" letter-spacing="-0.5">Saleh Houranfar</text>
-    <text x="44" y="124" fill="#8B949E" font-size="15" font-weight="400">Robotics Software Developer, Researcher &amp; Official Instructor</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="42" y="44" fill="#8B949E" font-size="11" font-weight="600" letter-spacing="2">ROBOTICS  ·  EMBEDDED SYSTEMS  ·  COMPUTER VISION</text>
+    <text x="42" y="92" fill="#F0F6FC" font-size="36" font-weight="700" letter-spacing="-0.5">Saleh Houranfar</text>
+    <text x="42" y="120" fill="#8B949E" font-size="15">Robotics Software Developer &amp; Instructor</text>
   </g>
 
-  <!-- Core Stack Pills -->
-  <g font-family="'DejaVu Sans Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600">
-    <rect x="44" y="144" width="62" height="24" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <text x="75" y="160" fill="#E6EDF3" text-anchor="middle">ROS 2</text>
-
-    <rect x="114" y="144" width="92" height="24" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <text x="160" y="160" fill="#E6EDF3" text-anchor="middle">Python / C</text>
-
-    <rect x="214" y="144" width="114" height="24" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <text x="271" y="160" fill="#E6EDF3" text-anchor="middle">Linux LPIC-1</text>
-
-    <rect x="336" y="144" width="74" height="24" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <text x="373" y="160" fill="#E6EDF3" text-anchor="middle">OpenCV</text>
-
-    <rect x="418" y="144" width="128" height="24" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <text x="482" y="160" fill="#E6EDF3" text-anchor="middle">Embedded &amp; PLC</text>
-  </g>
-
-  <!-- Right Credential Card -->
-  <g transform="translate(668, 36)">
-    <rect width="248" height="118" rx="8" fill="#11161D" stroke="#2D2615" stroke-width="1.2"/>
-    <rect x="1" y="1" width="246" height="3" rx="1.5" fill="url(#goldLine)"/>
-
+  <g transform="translate(684, 38)">
+    <rect width="236" height="80" rx="8" fill="#11161D" stroke="#2D2615" stroke-width="1.2"/>
+    <rect x="1" y="1" width="234" height="3" rx="1.5" fill="url(#gold)"/>
     <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-      <text x="20" y="30" fill="#D4AF37" font-size="10.5" font-weight="700" letter-spacing="1.6">WORLDSKILLS IRAN</text>
-      <text x="20" y="55" fill="#F0F6FC" font-size="15.5" font-weight="700">National Gold Medalist</text>
-      <text x="20" y="75" fill="#8B949E" font-size="12">1st Place · Robotics (22nd Edition)</text>
-
-      <line x1="20" y1="88" x2="228" y2="88" stroke="#21262D" stroke-width="1"/>
-
-      <circle cx="25" cy="103" r="3.5" fill="#3FB950"/>
-      <text x="36" y="107" fill="#C9D1D9" font-size="11.5" font-weight="500">300+ Trainees Mentored</text>
+      <text x="18" y="29" fill="#D4AF37" font-size="10.5" font-weight="700" letter-spacing="1.5">WORLDSKILLS IRAN</text>
+      <text x="18" y="51" fill="#F0F6FC" font-size="15" font-weight="700">Gold Medalist</text>
+      <text x="18" y="68" fill="#8B949E" font-size="11.5">1st Place · Robotics</text>
     </g>
   </g>
 </svg>
