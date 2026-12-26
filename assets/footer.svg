@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 64" width="1000" height="64">
+  <rect width="1000" height="64" fill="#05070A" stroke="#1E2630" stroke-width="1"/>
+  <path d="M 0 32 L 320 32 L 336 16 L 350 48 L 364 24 L 376 32 L 624 32 L 636 24 L 650 48 L 664 16 L 680 32 L 1000 32"
+        fill="none" stroke="#1A222C" stroke-width="2"/>
+  <path d="M 0 32 L 320 32 L 336 16 L 350 48 L 364 24 L 376 32 L 624 32 L 636 24 L 650 48 L 664 16 L 680 32 L 1000 32"
+        fill="none" stroke="#D94330" stroke-width="2" stroke-dasharray="140 860">
+    <animate attributeName="stroke-dashoffset" from="1000" to="0" dur="3.2s" repeatCount="indefinite"/>
+  </path>
+  <rect x="382" y="18" width="236" height="28" fill="#05070A" stroke="#222A35" stroke-width="1"/>
+  <text x="500" y="36" fill="#8B949E" font-family="'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="2">RUSTED CHASSIS // LIVE CODE</text>
+</svg>
