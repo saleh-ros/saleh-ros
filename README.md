@@ -2,25 +2,16 @@
   <img src="./assets/banner-gold.svg" width="100%" alt="Saleh Houranfar" />
 </p>
 
-Robotics software developer and instructor working across **ROS 2**, **embedded systems**, **Linux**, and **computer vision**. National Gold Medalist in Robotics (22nd WorldSkills Iran — 2025 / 1404).
+Robotics software developer, mechatronics researcher, and official instructor specializing in **ROS 2**, **embedded systems**, **Linux**, **computer vision**, **industrial automation**, and **applied AI**. National Gold Medalist in Robotics (22nd WorldSkills Iran — 2025 / 1404).
 
 ---
 
 ### Tech Stack
 
-**Languages**  
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=F0F6FC)
-![C](https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=F0F6FC)
-![MicroPython](https://img.shields.io/badge/MicroPython-161B22?style=flat-square&logo=micropython&logoColor=F0F6FC)
-![Bash](https://img.shields.io/badge/Bash-161B22?style=flat-square&logo=gnubash&logoColor=F0F6FC)
-
-**Robotics & Vision**  
-![ROS 2](https://img.shields.io/badge/ROS_2-161B22?style=flat-square&logo=ros&logoColor=F0F6FC)
-![OpenCV](https://img.shields.io/badge/OpenCV-161B22?style=flat-square&logo=opencv&logoColor=F0F6FC)
-
-**Systems & Hardware**  
-![Linux](https://img.shields.io/badge/Linux_(LPIC--1)-161B22?style=flat-square&logo=linux&logoColor=F0F6FC)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-161B22?style=flat-square&logo=raspberrypi&logoColor=F0F6FC)
-![Arduino](https://img.shields.io/badge/Arduino-161B22?style=flat-square&logo=arduino&logoColor=F0F6FC)
-![Industrial PLC](https://img.shields.io/badge/Industrial_PLC-161B22?style=flat-square&logoColor=F0F6FC)
-![Industrial Electronics](https://img.shields.io/badge/Industrial_Electronics-161B22?style=flat-square&logoColor=F0F6FC)
+| Area | Skills & Technologies |
+| :--- | :--- |
+| **Languages & Scripting** | ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=F0F6FC) ![C](https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=F0F6FC) ![C++](https://img.shields.io/badge/C%2B%2B-161B22?style=flat-square&logo=cplusplus&logoColor=F0F6FC) ![MicroPython](https://img.shields.io/badge/MicroPython-161B22?style=flat-square&logo=micropython&logoColor=F0F6FC) ![Bash](https://img.shields.io/badge/Bash_Scripting-161B22?style=flat-square&logo=gnubash&logoColor=F0F6FC) |
+| **Robotics & Control** | ![ROS 2](https://img.shields.io/badge/ROS_2-161B22?style=flat-square&logo=ros&logoColor=F0F6FC) ![Gazebo](https://img.shields.io/badge/Gazebo-161B22?style=flat-square&logo=gazebo&logoColor=F0F6FC) ![SLAM](https://img.shields.io/badge/2D_%26_3D_SLAM-21262D?style=flat-square) ![Navigation](https://img.shields.io/badge/Navigation_%26_Localization-21262D?style=flat-square) ![Omni](https://img.shields.io/badge/Omni--Directional_Kinematics-21262D?style=flat-square) ![Manipulators](https://img.shields.io/badge/Multi--Axis_Manipulators-21262D?style=flat-square) ![Mechatronics](https://img.shields.io/badge/Mechatronics-21262D?style=flat-square) |
+| **Computer Vision & AI** | ![OpenCV](https://img.shields.io/badge/OpenCV-161B22?style=flat-square&logo=opencv&logoColor=F0F6FC) ![Applied AI](https://img.shields.io/badge/Applied_AI-21262D?style=flat-square) ![Object Tracking](https://img.shields.io/badge/Object_Detection_%26_Tracking-21262D?style=flat-square) ![Motion Processing](https://img.shields.io/badge/Motion_Processing-21262D?style=flat-square) ![Edge Vision](https://img.shields.io/badge/Edge_Computer_Vision-21262D?style=flat-square) |
+| **Embedded & Hardware** | ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-161B22?style=flat-square&logo=raspberrypi&logoColor=F0F6FC) ![Arduino](https://img.shields.io/badge/Arduino-161B22?style=flat-square&logo=arduino&logoColor=F0F6FC) ![ESP32](https://img.shields.io/badge/ESP32-161B22?style=flat-square&logo=espressif&logoColor=F0F6FC) ![Embedded Systems](https://img.shields.io/badge/Embedded_Systems-21262D?style=flat-square) ![IoT](https://img.shields.io/badge/IoT-21262D?style=flat-square) ![Industrial Electronics](https://img.shields.io/badge/Industrial_Electronics-21262D?style=flat-square) ![Biosensors](https://img.shields.io/badge/Biosensors_%26_Wearables-21262D?style=flat-square) ![PCB](https://img.shields.io/badge/PCB_%26_Hardware_Design-21262D?style=flat-square) |
+| **Systems, Industrial & RF** | ![Linux](https://img.shields.io/badge/Linux_(LPIC--1)-161B22?style=flat-square&logo=linux&logoColor=F0F6FC) ![Ubuntu](https://img.shields.io/badge/Ubuntu-161B22?style=flat-square&logo=ubuntu&logoColor=F0F6FC) ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F0F6FC) ![PLC](https://img.shields.io/badge/Industrial_PLC-21262D?style=flat-square) ![RF](https://img.shields.io/badge/RF_Signal_Analysis-21262D?style=flat-square) ![Telemetry](https://img.shields.io/badge/Networked_Telemetry_%26_Control-21262D?style=flat-square) ![Sensor Fusion](https://img.shields.io/badge/Sensor_Fusion-21262D?style=flat-square) |
